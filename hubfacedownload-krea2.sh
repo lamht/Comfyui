@@ -145,7 +145,8 @@ download_model "Krea2_spread_odi.safetensors" wget -O "$BASE/loras/Krea2_spread_
 
 #https://www.dropbox.com/scl/fi/0d5y77xa2uy7ma81aiyjy/Krea_2_innie_82_rank_128-0000001000.safetensors?rlkey=ucv5f2zg2yqc0t23pn62fd4e0&st=8bfkyzmh&dl=0
 download_model "Krea_2_innie_82_rank_128-0000001000.safetensors" wget -O "$BASE/loras/Krea_2_innie_82_rank_128-0000001000.safetensors" "https://www.dropbox.com/scl/fi/0d5y77xa2uy7ma81aiyjy/Krea_2_innie_82_rank_128-0000001000.safetensors?rlkey=ucv5f2zg2yqc0t23pn62fd4e0&st=8bfkyzmh&dl=1"
-
+#https://huggingface.co/goodluck0290/odi/blob/main/krea2_snofs_v1_6.safetensors
+dơwnload_model "krea2_snofs_v1_6.safetensors" wget -O "$BASE/loras/krea2_snofs_v1_6.safetensors" "https://huggingface.co/goodluck0290/odi/resolve/main/krea2_snofs_v1_6.safetensors"
 # =========================================================
 # DOWNLOAD KREA 2 TURBO FP8
 # =========================================================
