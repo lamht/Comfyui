@@ -18,11 +18,6 @@ if ! command -v hf >/dev/null 2>&1; then
   curl -LsSf https://hf.co/cli/install.sh | bash
 fi
 
-## INSTALLATION GDOWN (Colab only)
-if [ "${COLAB:-}" = "1" ] && ! command -v gdown >/dev/null 2>&1; then
-  pip install -q gdown
-fi
-
 # tăng tốc download
 export HF_XET_HIGH_PERFORMANCE=1
 
@@ -148,6 +143,8 @@ download_model "krea2_pretty_odi_v2.safetensors" wget -O "$BASE/loras/krea2_pret
 #https://www.dropbox.com/scl/fi/4tbklc8dhbijs0pz14a9b/Krea2_spread_odi.safetensors?rlkey=uresac2gggw89ycyd5hbxo04o&st=uo69zn9i&dl=0
 download_model "Krea2_spread_odi.safetensors" wget -O "$BASE/loras/Krea2_spread_odi.safetensors" "https://www.dropbox.com/scl/fi/4tbklc8dhbijs0pz14a9b/Krea2_spread_odi.safetensors?rlkey=uresac2gggw89ycyd5hbxo04o&st=uo69zn9i&dl=1"
 
+#https://www.dropbox.com/scl/fi/0d5y77xa2uy7ma81aiyjy/Krea_2_innie_82_rank_128-0000001000.safetensors?rlkey=ucv5f2zg2yqc0t23pn62fd4e0&st=8bfkyzmh&dl=0
+download_model "Krea_2_innie_82_rank_128-0000001000.safetensors" wget -O "$BASE/loras/Krea_2_innie_82_rank_128-0000001000.safetensors" "https://www.dropbox.com/scl/fi/0d5y77xa2uy7ma81aiyjy/Krea_2_innie_82_rank_128-0000001000.safetensors?rlkey=ucv5f2zg2yqc0t23pn62fd4e0&st=8bfkyzmh&dl=1"
 
 # =========================================================
 # DOWNLOAD KREA 2 TURBO FP8
