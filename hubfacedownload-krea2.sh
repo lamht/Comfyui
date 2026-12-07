@@ -3,6 +3,10 @@
 set -e
 set -o pipefail
 
+DOWNLOAD_SCRIPT_VERSION="krea2-download-recovery-2026-12-07"
+printf '[INFO] [%s] Download script version: %s\n' \
+  "$(date '+%Y-%m-%d %H:%M:%S')" "$DOWNLOAD_SCRIPT_VERSION"
+
 # ==============================
 # SET TOKEN
 # ==============================
@@ -20,6 +24,8 @@ fi
 
 # tăng tốc download
 export HF_XET_HIGH_PERFORMANCE=1
+
+DOWNLOAD_FAILURES=0
 
 download_model() {
   local model="$1"
@@ -99,7 +105,7 @@ download_model() {
       "$(((elapsed % 3600) / 60))" \
       "$((elapsed % 60))" >&2
 
-    return "$status"
+    DOWNLOAD_FAILURES=$((DOWNLOAD_FAILURES + 1))
   fi
 }
 
@@ -199,7 +205,13 @@ download_model "krea2_snofs_v1_6.safetensors" wget -O "$BASE/loras/krea2_snofs_v
       vae/qwen_image_vae.safetensors \
       --local-dir "$BASE"
 
-    echo "[INFO] KREA 2 Turbo FP8 download completed"
+    echo "[INFO] KREA 2 Turbo FP8 download attempts finished"
 
+
+if [ "$DOWNLOAD_FAILURES" -gt 0 ]; then
+  printf '[ERROR] %s model download(s) failed; remaining downloads were attempted.\n' \
+    "$DOWNLOAD_FAILURES" >&2
+  exit 1
+fi
 
 echo "✅ Download complete!"
