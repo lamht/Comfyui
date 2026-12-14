@@ -185,7 +185,43 @@ hf download Sentinel7/krea2 \
   2729157/3288922/krea2_better_pussy_poses_v4.2.1.safetensors \
   --revision e8e4b15c062055e008f468806939978f49304800 \
   --local-dir /app/ComfyUI/models/loras/krea2/
-  
+
+#https://huggingface.co/Sentinel7/krea2/blob/e8e4b15c062055e008f468806939978f49304800/1479841/3153385/k_cuminmouth.safetensors
+hf download Sentinel7/krea2 \
+  1479841/3153385/k_cuminmouth.safetensors \
+  --revision e8e4b15c062055e008f468806939978f49304800 \
+  --local-dir /app/ComfyUI/models/loras/krea2/
+
+#https://huggingface.co/Sentinel7/krea2/blob/e8e4b15c062055e008f468806939978f49304800/1631195/3251091/double_handjob_kneeling_Krea_2_epoch_20.safetensors
+hf download Sentinel7/krea2 \
+  1631195/3251091/double_handjob_kneeling_Krea_2_epoch_20.safetensors \
+  --revision e8e4b15c062055e008f468806939978f49304800 \
+  --local-dir /app/ComfyUI/models/loras/krea2/
+
+#https://huggingface.co/Sentinel7/krea2/blob/e8e4b15c062055e008f468806939978f49304800/2027766/3188610/krea2_bodyswap_v1.safetensors
+hf download Sentinel7/krea2 \
+  2027766/3188610/krea2_bodyswap_v1.safetensors \
+  --revision e8e4b15c062055e008f468806939978f49304800 \
+  --local-dir /app/ComfyUI/models/loras/krea2/
+
+#https://huggingface.co/Sentinel7/krea2/blob/e8e4b15c062055e008f468806939978f49304800/2837946/3203180/krea2_innie_pussy.safetensors
+hf download Sentinel7/krea2 \
+  2837946/3203180/krea2_innie_pussy.safetensors \
+  --revision e8e4b15c062055e008f468806939978f49304800 \
+  --local-dir /app/ComfyUI/models/loras/krea2/
+
+#https://huggingface.co/Sentinel7/krea2/blob/e8e4b15c062055e008f468806939978f49304800/2883058/3258769/doggystyle_fuck_in_a_lane_Krea_2_epoch_20.safetensors
+hf download Sentinel7/krea2 \
+  2883058/3258769/doggystyle_fuck_in_a_lane_Krea_2_epoch_20.safetensors \
+  --revision e8e4b15c062055e008f468806939978f49304800 \
+  --local-dir /app/ComfyUI/models/loras/krea2/
+
+#https://huggingface.co/Sentinel7/krea2/blob/main/2872371/3245437/skirt_lift_krea2.safetensors
+hf download Sentinel7/krea2 \
+  2872371/3245437/skirt_lift_krea2.safetensors \
+  --revision main \
+  --local-dir /app/ComfyUI/models/loras/krea2/
+
 # =========================================================
 # DOWNLOAD KREA 2 TURBO FP8
 # =========================================================
