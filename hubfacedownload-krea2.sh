@@ -165,17 +165,27 @@ hf download Sentinel7/krea2 2257360/3249184/pussy_spread_wide_open_epoch_10.safe
 hf download Sentinel7/krea2 2724972/3406344/yt_takushiage-panties_krea2_261011.safetensors --local-dir /app/ComfyUI/models/loras/krea2/
 
 #https://huggingface.co/Sentinel7/krea2/blob/e8e4b15c062055e008f468806939978f49304800/2742640/3084588/Krea2%20NSFW%2B.safetensors
-#hf download Sentinel7/krea2 2742640/3084588/Krea2%20NSFW%2B.safetensors --local-dir /app/ComfyUI/models/loras/krea2/
+hf download Sentinel7/krea2 \
+  "2742640/3084588/Krea2 NSFW+.safetensors" \
+  --local-dir /app/ComfyUI/models/loras/krea2
 
 #https://huggingface.co/Sentinel7/krea2/blob/e8e4b15c062055e008f468806939978f49304800/2740610/3147893/Krea%202%20-%20Cameltoe%20v3.safetensors
-hf download Sentinel7/krea2 2740610/3147893/Krea%202%20-%20Cameltoe%20v3.safetensors --local-dir /app/ComfyUI/models/loras/krea2/
+hf download Sentinel7/krea2 \
+  "2740610/3147893/Krea 2 - Cameltoe v3.safetensors" \
+  --local-dir /app/ComfyUI/models/loras/krea2
 
 #https://huggingface.co/Sentinel7/krea2/blob/e8e4b15c062055e008f468806939978f49304800/2704248/3155315/Oops_no_panties.safetensors
-hf download Sentinel7/krea2 2704248/3155315/Oops_no_panties.safetensors --local-dir /app/ComfyUI/models/loras/krea2/
+hf download Sentinel7/krea2 \
+  2704248/3155315/Oops_no_panties.safetensors \
+  --revision e8e4b15c062055e008f468806939978f49304800 \
+  --local-dir /app/ComfyUI/models/loras/krea2/
 
 #https://huggingface.co/Sentinel7/krea2/blob/e8e4b15c062055e008f468806939978f49304800/2729157/3288922/krea2_better_pussy_poses_v4.2.1.safetensors
-hf download Sentinel7/krea2 2704248/3155315/Oops_no_panties.safetensors --local-dir /app/ComfyUI/models/loras/krea2/
-
+hf download Sentinel7/krea2 \
+  2729157/3288922/krea2_better_pussy_poses_v4.2.1.safetensors \
+  --revision e8e4b15c062055e008f468806939978f49304800 \
+  --local-dir /app/ComfyUI/models/loras/krea2/
+  
 # =========================================================
 # DOWNLOAD KREA 2 TURBO FP8
 # =========================================================
