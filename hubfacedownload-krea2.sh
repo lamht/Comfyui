@@ -222,6 +222,12 @@ hf download Sentinel7/krea2 \
   --revision main \
   --local-dir /app/ComfyUI/models/loras/krea2/
 
+#https://huggingface.co/Sentinel7/krea2/blob/main/2943790/3333158/side_blowjob_krea2_epoch_20.safetensors
+hf download Sentinel7/krea2 \
+  2943790/3333158/side_blowjob_krea2_epoch_20.safetensors \
+  --revision main \
+  --local-dir /app/ComfyUI/models/loras/krea2/
+
 # =========================================================
 # DOWNLOAD KREA 2 TURBO FP8
 # =========================================================
