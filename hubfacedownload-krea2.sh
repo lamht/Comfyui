@@ -156,7 +156,25 @@ download_model "Krea2_spread_odi.safetensors" wget -O "$BASE/loras/Krea2_spread_
 download_model "Krea_2_innie_82_rank_128-0000001000.safetensors" wget -O "$BASE/loras/Krea_2_innie_82_rank_128-0000001000.safetensors" "https://www.dropbox.com/scl/fi/0d5y77xa2uy7ma81aiyjy/Krea_2_innie_82_rank_128-0000001000.safetensors?rlkey=ucv5f2zg2yqc0t23pn62fd4e0&st=8bfkyzmh&dl=1"
 
 #https://huggingface.co/goodluck0290/odi/blob/main/krea2_snofs_v1_6.safetensors
-hf download goodluck0290/odi krea2_snofs_v1_6.safetensors --local-dir /app/ComfyUI/models/loras
+hf download goodluck0290/odi krea2_snofs_v1_6.safetensors --local-dir /app/ComfyUI/models/loras/krea2/
+
+#https://huggingface.co/Sentinel7/krea2/blob/e8e4b15c062055e008f468806939978f49304800/2257360/3249184/pussy_spread_wide_open_epoch_10.safetensors
+hf download Sentinel7/krea2 2257360/3249184/pussy_spread_wide_open_epoch_10.safetensors --local-dir /app/ComfyUI/models/loras/krea2/
+
+#https://huggingface.co/Sentinel7/krea2/blob/e8e4b15c062055e008f468806939978f49304800/2724972/3406344/yt_takushiage-panties_krea2_261011.safetensors
+hf download Sentinel7/krea2 2724972/3406344/yt_takushiage-panties_krea2_261011.safetensors --local-dir /app/ComfyUI/models/loras/krea2/
+
+#https://huggingface.co/Sentinel7/krea2/blob/e8e4b15c062055e008f468806939978f49304800/2742640/3084588/Krea2%20NSFW%2B.safetensors
+hf download Sentinel7/krea2 2742640/3084588/Krea2%20NSFW%2B.safetensors --local-dir /app/ComfyUI/models/loras/krea2/
+
+#https://huggingface.co/Sentinel7/krea2/blob/e8e4b15c062055e008f468806939978f49304800/2740610/3147893/Krea%202%20-%20Cameltoe%20v3.safetensors
+hf download Sentinel7/krea2 2740610/3147893/Krea%202%20-%20Cameltoe%20v3.safetensors --local-dir /app/ComfyUI/models/loras/krea2/
+
+#https://huggingface.co/Sentinel7/krea2/blob/e8e4b15c062055e008f468806939978f49304800/2704248/3155315/Oops_no_panties.safetensors
+hf download Sentinel7/krea2 2704248/3155315/Oops_no_panties.safetensors --local-dir /app/ComfyUI/models/loras/krea2/
+
+#https://huggingface.co/Sentinel7/krea2/blob/e8e4b15c062055e008f468806939978f49304800/2729157/3288922/krea2_better_pussy_poses_v4.2.1.safetensors
+hf download Sentinel7/krea2 2704248/3155315/Oops_no_panties.safetensors --local-dir /app/ComfyUI/models/loras/krea2/
 
 # =========================================================
 # DOWNLOAD KREA 2 TURBO FP8
