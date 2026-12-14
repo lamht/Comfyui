@@ -165,7 +165,7 @@ hf download Sentinel7/krea2 2257360/3249184/pussy_spread_wide_open_epoch_10.safe
 hf download Sentinel7/krea2 2724972/3406344/yt_takushiage-panties_krea2_261011.safetensors --local-dir /app/ComfyUI/models/loras/krea2/
 
 #https://huggingface.co/Sentinel7/krea2/blob/e8e4b15c062055e008f468806939978f49304800/2742640/3084588/Krea2%20NSFW%2B.safetensors
-hf download Sentinel7/krea2 2742640/3084588/Krea2%20NSFW%2B.safetensors --local-dir /app/ComfyUI/models/loras/krea2/
+#hf download Sentinel7/krea2 2742640/3084588/Krea2%20NSFW%2B.safetensors --local-dir /app/ComfyUI/models/loras/krea2/
 
 #https://huggingface.co/Sentinel7/krea2/blob/e8e4b15c062055e008f468806939978f49304800/2740610/3147893/Krea%202%20-%20Cameltoe%20v3.safetensors
 hf download Sentinel7/krea2 2740610/3147893/Krea%202%20-%20Cameltoe%20v3.safetensors --local-dir /app/ComfyUI/models/loras/krea2/
