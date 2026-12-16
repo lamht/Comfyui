@@ -234,6 +234,7 @@ hf download reverentelusarca/krea2-detail-enhancer-edit-lora \
   --revision main \
   --local-dir /app/ComfyUI/models/loras/krea2/
 
+
 # =========================================================
 # DOWNLOAD KREA 2 TURBO FP8
 # =========================================================
