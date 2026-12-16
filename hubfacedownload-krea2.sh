@@ -228,6 +228,12 @@ hf download Sentinel7/krea2 \
   --revision main \
   --local-dir /app/ComfyUI/models/loras/krea2/
 
+#https://huggingface.co/reverentelusarca/krea2-detail-enhancer-edit-lora/blob/main/krea-detail-enhancer-exp.safetensors
+hf download reverentelusarca/krea2-detail-enhancer-edit-lora \
+  krea-detail-enhancer-exp.safetensors \
+  --revision main \
+  --local-dir /app/ComfyUI/models/loras/krea2/
+
 # =========================================================
 # DOWNLOAD KREA 2 TURBO FP8
 # =========================================================
