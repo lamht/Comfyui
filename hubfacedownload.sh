@@ -174,35 +174,14 @@ download_model "my_lora_klein_002_v3.safetensors" wget -O "$BASE/loras/my_lora_k
 #https://www.dropbox.com/scl/fi/17zg9vmp5onzzg13erza7/mylora_klein_002_v4_500.safetensors?rlkey=hn50hutqy58kcqt7rv4o52nz5&st=5xzoc9zg&dl=0
 download_model "mylora_klein_002_v4_500.safetensors" wget -O "$BASE/loras/mylora_klein_002_v4_500.safetensors" "https://www.dropbox.com/scl/fi/17zg9vmp5onzzg13erza7/mylora_klein_002_v4_500.safetensors?rlkey=hn50hutqy58kcqt7rv4o52nz5&st=5xzoc9zg&dl=1"
 
-#https://www.dropbox.com/scl/fi/bk3fydes62owf9p7red7d/mylora_klein_003.safetensors?rlkey=o1og3d1iw2mh6e62wa63dp477&st=8rpznx5d&dl=0
-download_model "mylora_klein_003.safetensors" wget -O "$BASE/loras/mylora_klein_003.safetensors" "https://www.dropbox.com/scl/fi/bk3fydes62owf9p7red7d/mylora_klein_003.safetensors?rlkey=o1og3d1iw2mh6e62wa63dp477&st=8rpznx5d&dl=1"
-
 # https://www.dropbox.com/scl/fi/lew172dl9zaygl17wgvqv/my_lora_klein_004_000000300.safetensors?rlkey=0hbw51g0j3kjcvgjxecag4oc6&st=7zu7mowi&dl=0
 download_model "my_lora_klein_004_000000300.safetensors" wget -O "$BASE/loras/my_lora_klein_004_000000300.safetensors" "https://www.dropbox.com/scl/fi/lew172dl9zaygl17wgvqv/my_lora_klein_004_000000300.safetensors?rlkey=0hbw51g0j3kjcvgjxecag4oc6&st=7zu7mowi&dl=1"
-
-# https://www.dropbox.com/scl/fi/vftvcrsdkv2w0gru8rg0e/mylora_klein_003_000001250.safetensors?rlkey=i4pv7muazvsyuu95xqucmryhi&st=zltv03vi&dl=0
-download_model "mylora_klein_003_000001250.safetensors" wget -O "$BASE/loras/mylora_klein_003_000001250.safetensors" "https://www.dropbox.com/scl/fi/vftvcrsdkv2w0gru8rg0e/mylora_klein_003_000001250.safetensors?rlkey=i4pv7muazvsyuu95xqucmryhi&st=zltv03vi&dl=1"
-
-# https://www.dropbox.com/scl/fi/s31598pqvn6ta8n7xs5ny/mylora_klein_003_v2.safetensors?rlkey=x23rzbzlaxchbtzh6pphi1u8w&st=aexasb06&dl=0
-download_model "mylora_klein_003_v2.safetensors" wget -O "$BASE/loras/mylora_klein_003_v2.safetensors" "https://www.dropbox.com/scl/fi/s31598pqvn6ta8n7xs5ny/mylora_klein_003_v2.safetensors?rlkey=x23rzbzlaxchbtzh6pphi1u8w&st=aexasb06&dl=1"
 
 #https://www.dropbox.com/scl/fi/0amzv29fwuqohyuw1cv7k/mylora_klein_003_v3_000002200.safetensors?rlkey=xgr6ub84ufcmvdqcxxdeteh3a&st=1bdwinw1&dl=0
 download_model "mylora_klein_003_v3_000002200.safetensors" wget -O "$BASE/loras/mylora_klein_003_v3_000002200.safetensors" "https://www.dropbox.com/scl/fi/0amzv29fwuqohyuw1cv7k/mylora_klein_003_v3_000002200.safetensors?rlkey=xgr6ub84ufcmvdqcxxdeteh3a&st=1bdwinw1&dl=1"
 
 #https://www.dropbox.com/scl/fi/8msnw9ovc2b6idl7708ac/mylora_klein_003_v3_000002400.safetensors?rlkey=5k6nsxec85b066amod31sxam1&st=juxgsxkt&dl=0
 download_model "mylora_klein_003_v3_000002400.safetensors" wget -O "$BASE/loras/mylora_klein_003_v3_000002400.safetensors" "https://www.dropbox.com/scl/fi/8msnw9ovc2b6idl7708ac/mylora_klein_003_v3_000002400.safetensors?rlkey=5k6nsxec85b066amod31sxam1&st=juxgsxkt&dl=1"
-
-#https://www.dropbox.com/scl/fi/p89nork7ozmitcy8gbicw/flux3_003_v1_00000750.safetensors?rlkey=e9fgwwhnjjpmqurzl5h15s8an&st=xlwiy06x&dl=0
-download_model "flux3_003_v1_00000750.safetensors" wget -O "$BASE/loras/flux3_003_v1_00000750.safetensors" "https://www.dropbox.com/scl/fi/p89nork7ozmitcy8gbicw/flux3_003_v1_00000750.safetensors?rlkey=e9fgwwhnjjpmqurzl5h15s8an&st=xlwiy06x&dl=1"
-
-#https://www.dropbox.com/scl/fi/kyoofycjxvk7pwy9agugq/flux3_003_v1_00001000.safetensors?rlkey=04h4hxt6d6u6rk05puwdces8a&st=lzekfrb4&dl=0
-download_model "flux3_003_v1_00001000.safetensors" wget -O "$BASE/loras/flux3_003_v1_00001000.safetensors" "https://www.dropbox.com/scl/fi/kyoofycjxvk7pwy9agugq/flux3_003_v1_00001000.safetensors?rlkey=04h4hxt6d6u6rk05puwdces8a&st=lzekfrb4&dl=1"
-
-#https://www.dropbox.com/scl/fi/e3mj3r26agly8gv3i6jx8/flux3_003_v1_000001250.safetensors?rlkey=xiatw1m0wxdfnwtkhqoul211z&st=1052g158&dl=0
-download_model "flux3_003_v1_000001250.safetensors" wget -O "$BASE/loras/flux3_003_v1_000001250.safetensors" "https://www.dropbox.com/scl/fi/e3mj3r26agly8gv3i6jx8/flux3_003_v1_000001250.safetensors?rlkey=xiatw1m0wxdfnwtkhqoul211z&st=1052g158&dl=1"
-
-#https://www.dropbox.com/scl/fi/lqihsip4kj2qot1w88ykd/flux3_003_v1_00001500.safetensors?rlkey=f2c9k3thtjspiuggaqjygpqc6&st=e1mfu2zd&dl=0
-download_model "flux3_003_v1_00001500.safetensors" wget -O "$BASE/loras/flux3_003_v1_00001500.safetensors" "https://www.dropbox.com/scl/fi/lqihsip4kj2qot1w88ykd/flux3_003_v1_00001500.safetensors?rlkey=f2c9k3thtjspiuggaqjygpqc6&st=e1mfu2zd&dl=1"
 
 # https://www.dropbox.com/scl/fi/6nvl483ugp9mwlllg2w04/my_lora_klein_004_v2_000001250.safetensors?rlkey=42r12ptupfdghehsw0t2o00xz&st=tp2ldcew&dl=0
 download_model "my_lora_klein_004_v2_000001250.safetensors" wget -O "$BASE/loras/my_lora_klein_004_v2_000001250.safetensors" "https://www.dropbox.com/scl/fi/6nvl483ugp9mwlllg2w04/my_lora_klein_004_v2_000001250.safetensors?rlkey=42r12ptupfdghehsw0t2o00xz&st=tp2ldcew&dl=1"
@@ -225,9 +204,6 @@ download_model "Flux2209B20DetaiLoRA.safetensors" wget -O "$BASE/loras/Flux2209B
 #https://www.dropbox.com/scl/fi/ybxpghxzdg6fhtdng2e4a/f2k_9B_lcs_consist_preview.safetensors?rlkey=mt5hf1opewv89bskw838t17i7&st=2zhlzry6&dl=0
 download_model "f2k_9B_lcs_consist_preview.safetensors" wget -O "$BASE/loras/f2k_9B_lcs_consist_preview.safetensors" "https://www.dropbox.com/scl/fi/ybxpghxzdg6fhtdng2e4a/f2k_9B_lcs_consist_preview.safetensors?rlkey=mt5hf1opewv89bskw838t17i7&st=2zhlzry6&dl=1"
 
-#https://www.dropbox.com/scl/fi/pws3t2zqx6597fuy2darh/pusfix-klein.safetensors?rlkey=3fooobe4nawbn3ttisl50zt9n&st=z7g744vu&dl=0
-download_model "pusfix-klein.safetensors" wget -O "$BASE/loras/pusfix-klein.safetensors" "https://www.dropbox.com/scl/fi/pws3t2zqx6597fuy2darh/pusfix-klein.safetensors?rlkey=3fooobe4nawbn3ttisl50zt9n&st=z7g744vu&dl=1"
-
 #https://www.dropbox.com/scl/fi/qkdbb5nsjammi4gp0hfo1/flux-2-klein-9b_odi_V1.safetensors?rlkey=ixajje8wpyuzw1s4kxvjurslc&st=vm58nmrr&dl=0
 download_model "flux-2-klein-9b_odi_V1.safetensors" wget -O "$BASE/loras/flux-2-klein-9b_odi_V1.safetensors" "https://www.dropbox.com/scl/fi/qkdbb5nsjammi4gp0hfo1/flux-2-klein-9b_odi_V1.safetensors?rlkey=ixajje8wpyuzw1s4kxvjurslc&st=vm58nmrr&dl=1"
 
@@ -239,16 +215,6 @@ download_model "Flux3_skin_texture-step-5000.safetensors" wget -O "$BASE/loras/F
 
 #https://www.dropbox.com/scl/fi/2nesydurq0udcnhkxl1fa/Klein9b_ultra_real_v5_pro.safetensors?rlkey=n8xdd6b5oy1u5t901eo9xmhcz&st=w5ffllmh&dl=0
 download_model "Klein9b_ultra_real_v5_pro.safetensors" wget -O "$BASE/loras/Klein9b_ultra_real_v5_pro.safetensors" "https://www.dropbox.com/scl/fi/2nesydurq0udcnhkxl1fa/Klein9b_ultra_real_v5_pro.safetensors?rlkey=n8xdd6b5oy1u5t901eo9xmhcz&st=w5ffllmh&dl=1"
-
-#https://www.dropbox.com/scl/fi/9jsopj6oxqtva4mbuvi1w/Flux3_klein_facial_texture_10000.safetensors?rlkey=xdevnl7xbflkfrztlgvr3e1q9&st=z3hrkyp3&dl=0
-download_model "Flux3_klein_facial_texture_10000.safetensors" wget -O "$BASE/loras/Flux3_klein_facial_texture_10000.safetensors" "https://www.dropbox.com/scl/fi/9jsopj6oxqtva4mbuvi1w/Flux3_klein_facial_texture_10000.safetensors?rlkey=xdevnl7xbflkfrztlgvr3e1q9&st=z3hrkyp3&dl=1"
-
-#https://www.dropbox.com/scl/fi/6tju727bm7497g5gd43op/flux-3-image-klein-consistency.safetensors?rlkey=5lsuj65s8q4j4oednfo2gwgp9&st=hwnjbfb5&dl=0
-download_model "flux-3-image-klein-consistency.safetensors" wget -O "$BASE/loras/flux-3-image-klein-consistency.safetensors" "https://www.dropbox.com/scl/fi/6tju727bm7497g5gd43op/flux-3-image-klein-consistency.safetensors?rlkey=5lsuj65s8q4j4oednfo2gwgp9&st=hwnjbfb5&dl=1"
-
-hf download ausboss/FLUX-3-Image-Klein-Consistency-LoRA flux-3-image-klein-consistency.safetensors --local-dir /app/ComfyUI/models/loras
-hf download ausboss/FLUX-3-Image-Klein-Restore-LoRA flux-3-image-klein-restore.safetensors --local-dir /app/ComfyUI/models/loras
-hf download goodluck0290/odi Pussfix_flux3_klein_face_rank32_3000.safetensors --local-dir /app/ComfyUI/models/loras
 
 #https://huggingface.co/datasets/hardlyworking/Vagina-Vision-Image-Folder-Captions-Included/tree/main
 # =========================================================
