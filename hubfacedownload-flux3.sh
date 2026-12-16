@@ -148,6 +148,12 @@ hf download ausboss/FLUX-3-Image-Klein-Consistency-LoRA flux-3-image-klein-consi
 hf download ausboss/FLUX-3-Image-Klein-Restore-LoRA flux-3-image-klein-restore.safetensors --local-dir /app/ComfyUI/models/loras
 hf download goodluck0290/odi Pussfix_flux3_klein_face_rank32_3000.safetensors --local-dir /app/ComfyUI/models/loras
 
+#https://huggingface.co/yang520333/Flux3-image-klein-natural-facial-skin-texture-lora/blob/main/Flux3%20image%20klein%20Natural%20facial%20skin%20texture_10000.safetensors
+hf download yang520333/Flux3-image-klein-natural-facial-skin-texture-lora \
+  "Flux3 image klein Natural facial skin texture_10000.safetensors" \
+  --revision main \
+  --local-dir /app/ComfyUI/models/loras/
+  
 #https://huggingface.co/datasets/hardlyworking/Vagina-Vision-Image-Folder-Captions-Included/tree/main
 # =========================================================
 # DETECT FLUX VERSION
