@@ -216,6 +216,42 @@ download_model "Flux3_skin_texture-step-5000.safetensors" wget -O "$BASE/loras/F
 #https://www.dropbox.com/scl/fi/2nesydurq0udcnhkxl1fa/Klein9b_ultra_real_v5_pro.safetensors?rlkey=n8xdd6b5oy1u5t901eo9xmhcz&st=w5ffllmh&dl=0
 download_model "Klein9b_ultra_real_v5_pro.safetensors" wget -O "$BASE/loras/Klein9b_ultra_real_v5_pro.safetensors" "https://www.dropbox.com/scl/fi/2nesydurq0udcnhkxl1fa/Klein9b_ultra_real_v5_pro.safetensors?rlkey=n8xdd6b5oy1u5t901eo9xmhcz&st=w5ffllmh&dl=1"
 
+#https://huggingface.co/Sentinel7/flux2/blob/main/2063193/3030169/FLUX2_KLEIN_UNLOCKED_V2.safetensors
+hf download Sentinel7/flux2 \
+  2063193/3030169/FLUX2_KLEIN_UNLOCKED_V2.safetensors \
+  --revision main \
+  --local-dir /app/ComfyUI/models/loras/flux2/
+
+#https://huggingface.co/Sentinel7/flux2/blob/main/2637012/2960776/pussydiffusion-shaved_innie-f2-klein-9b_v1.safetensors
+hf download Sentinel7/flux2 \
+  2637012/2960776/pussydiffusion-shaved_innie-f2-klein-9b_v1.safetensors \
+  --revision main \
+  --local-dir /app/ComfyUI/models/loras/flux2/
+
+#https://huggingface.co/Sentinel7/flux2/blob/main/2587687/2906998/klein-dildo-7epoc-k3nk.safetensors
+hf download Sentinel7/flux2 \
+  2587687/2906998/klein-dildo-7epoc-k3nk.safetensors \
+  --revision main \
+  --local-dir /app/ComfyUI/models/loras/flux2/
+
+#https://huggingface.co/Sentinel7/flux2/blob/main/1972981/2960556/klein_snofs_v1_4.safetensors
+hf download Sentinel7/flux2 \
+  1972981/2960556/klein_snofs_v1_4.safetensors \
+  --revision main \
+  --local-dir /app/ComfyUI/models/loras/flux2/
+
+#https://huggingface.co/Sentinel7/flux2/blob/main/2027766/2610018/head_swap_flux-klein_9b_000003500.safetensors
+hf download Sentinel7/flux2 \
+  2027766/2610018/head_swap_flux-klein_9b_000003500.safetensors \
+  --revision main \
+  --local-dir /app/ComfyUI/models/loras/flux2/
+
+#https://huggingface.co/Sentinel7/flux2/blob/main/2592240/2912004/Pull_epoch_20.safetensors
+hf download Sentinel7/flux2 \
+  2592240/2912004/Pull_epoch_20.safetensors \
+  --revision main \
+  --local-dir /app/ComfyUI/models/loras/flux2/
+
 #https://huggingface.co/datasets/hardlyworking/Vagina-Vision-Image-Folder-Captions-Included/tree/main
 # =========================================================
 # DETECT FLUX VERSION
