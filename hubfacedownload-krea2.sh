@@ -234,7 +234,12 @@ hf download reverentelusarca/krea2-detail-enhancer-edit-lora \
   --revision main \
   --local-dir /app/ComfyUI/models/loras/krea2/
 
-
+#https://huggingface.co/fidel1234/Krea2/blob/main/aoiharu_krea2v2_28_float8.safetensors
+hf download fidel1234/Krea2 \
+  aoiharu_krea2v2_28_float8.safetensors \
+  --revision main \
+  --local-dir /app/ComfyUI/models/loras/krea2/
+  
 # =========================================================
 # DOWNLOAD KREA 2 TURBO FP8
 # =========================================================
