@@ -139,20 +139,20 @@ mkdir -p "$BASE/loras" "$BASE/checkpoints" "$BASE/clip" "$BASE/vae" "$BASE/upsca
 # ==============================
 
 #https://www.dropbox.com/scl/fi/9jsopj6oxqtva4mbuvi1w/Flux3_klein_facial_texture_10000.safetensors?rlkey=xdevnl7xbflkfrztlgvr3e1q9&st=z3hrkyp3&dl=0
-download_model "Flux3_klein_facial_texture_10000.safetensors" wget -O "$BASE/loras/Flux3_klein_facial_texture_10000.safetensors" "https://www.dropbox.com/scl/fi/9jsopj6oxqtva4mbuvi1w/Flux3_klein_facial_texture_10000.safetensors?rlkey=xdevnl7xbflkfrztlgvr3e1q9&st=z3hrkyp3&dl=1"
+download_model "Flux3_klein_facial_texture_10000.safetensors" wget -O "$BASE/loras/flux3/Flux3_klein_facial_texture_10000.safetensors" "https://www.dropbox.com/scl/fi/9jsopj6oxqtva4mbuvi1w/Flux3_klein_facial_texture_10000.safetensors?rlkey=xdevnl7xbflkfrztlgvr3e1q9&st=z3hrkyp3&dl=1"
 
 #https://www.dropbox.com/scl/fi/6tju727bm7497g5gd43op/flux-3-image-klein-consistency.safetensors?rlkey=5lsuj65s8q4j4oednfo2gwgp9&st=hwnjbfb5&dl=0
-download_model "flux-3-image-klein-consistency.safetensors" wget -O "$BASE/loras/flux-3-image-klein-consistency.safetensors" "https://www.dropbox.com/scl/fi/6tju727bm7497g5gd43op/flux-3-image-klein-consistency.safetensors?rlkey=5lsuj65s8q4j4oednfo2gwgp9&st=hwnjbfb5&dl=1"
+download_model "flux-3-image-klein-consistency.safetensors" wget -O "$BASE/loras/flux3/flux-3-image-klein-consistency.safetensors" "https://www.dropbox.com/scl/fi/6tju727bm7497g5gd43op/flux-3-image-klein-consistency.safetensors?rlkey=5lsuj65s8q4j4oednfo2gwgp9&st=hwnjbfb5&dl=1"
 
-hf download ausboss/FLUX-3-Image-Klein-Consistency-LoRA flux-3-image-klein-consistency.safetensors --local-dir /app/ComfyUI/models/loras
-hf download ausboss/FLUX-3-Image-Klein-Restore-LoRA flux-3-image-klein-restore.safetensors --local-dir /app/ComfyUI/models/loras
-hf download goodluck0290/odi Pussfix_flux3_klein_face_rank32_3000.safetensors --local-dir /app/ComfyUI/models/loras
+hf download ausboss/FLUX-3-Image-Klein-Consistency-LoRA flux-3-image-klein-consistency.safetensors --local-dir /app/ComfyUI/models/loras/flux3
+hf download ausboss/FLUX-3-Image-Klein-Restore-LoRA flux-3-image-klein-restore.safetensors --local-dir /app/ComfyUI/models/loras/flux3
+hf download goodluck0290/odi Pussfix_flux3_klein_face_rank32_3000.safetensors --local-dir /app/ComfyUI/models/loras/flux3
 
 #https://huggingface.co/yang520333/Flux3-image-klein-natural-facial-skin-texture-lora/blob/main/Flux3%20image%20klein%20Natural%20facial%20skin%20texture_10000.safetensors
 hf download yang520333/Flux3-image-klein-natural-facial-skin-texture-lora \
   "Flux3 image klein Natural facial skin texture_10000.safetensors" \
   --revision main \
-  --local-dir /app/ComfyUI/models/loras/
+  --local-dir /app/ComfyUI/models/loras/flux3
   
 #https://huggingface.co/datasets/hardlyworking/Vagina-Vision-Image-Folder-Captions-Included/tree/main
 # =========================================================
