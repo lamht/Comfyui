@@ -142,7 +142,7 @@ mkdir -p "$BASE/loras" "$BASE/checkpoints" "$BASE/clip" "$BASE/vae" "$BASE/upsca
 # download_model "Flux3_klein_facial_texture_10000.safetensors" wget -O "$BASE/loras/flux3/Flux3_klein_facial_texture_10000.safetensors" "https://www.dropbox.com/scl/fi/9jsopj6oxqtva4mbuvi1w/Flux3_klein_facial_texture_10000.safetensors?rlkey=xdevnl7xbflkfrztlgvr3e1q9&st=z3hrkyp3&dl=1"
 
 #https://www.dropbox.com/scl/fi/6tju727bm7497g5gd43op/flux-3-image-klein-consistency.safetensors?rlkey=5lsuj65s8q4j4oednfo2gwgp9&st=hwnjbfb5&dl=0
-download_model "flux-3-image-klein-consistency.safetensors" wget -O "$BASE/loras/flux3/flux-3-image-klein-consistency.safetensors" "https://www.dropbox.com/scl/fi/6tju727bm7497g5gd43op/flux-3-image-klein-consistency.safetensors?rlkey=5lsuj65s8q4j4oednfo2gwgp9&st=hwnjbfb5&dl=1"
+#download_model "flux-3-image-klein-consistency.safetensors" wget -O "$BASE/loras/flux3/flux-3-image-klein-consistency.safetensors" "https://www.dropbox.com/scl/fi/6tju727bm7497g5gd43op/flux-3-image-klein-consistency.safetensors?rlkey=5lsuj65s8q4j4oednfo2gwgp9&st=hwnjbfb5&dl=1"
 
 hf download ausboss/FLUX-3-Image-Klein-Consistency-LoRA flux-3-image-klein-consistency.safetensors --local-dir /app/ComfyUI/models/loras/flux3
 hf download ausboss/FLUX-3-Image-Klein-Restore-LoRA flux-3-image-klein-restore.safetensors --local-dir /app/ComfyUI/models/loras/flux3
