@@ -153,6 +153,12 @@ hf download yang520333/Flux3-image-klein-natural-facial-skin-texture-lora \
   "Flux3 image klein Natural facial skin texture_10000.safetensors" \
   --revision main \
   --local-dir /app/ComfyUI/models/loras/flux3
+
+#https://huggingface.co/goodluck0290/odi/blob/main/flux3_trsx64_003_r64_768_000001250.safetensors
+hf download goodluck0290/odi \
+  flux3_trsx64_003_r64_768_000001250.safetensors \
+  --revision main \
+  --local-dir /app/ComfyUI/models/loras/flux3
   
 #https://huggingface.co/datasets/hardlyworking/Vagina-Vision-Image-Folder-Captions-Included/tree/main
 # =========================================================
@@ -193,17 +199,7 @@ if [ "$USE_FLUX3" = "1" ]; then
       diffusion_models/flux3-image-klein-int8-convrot.safetensors \
       --local-dir "$BASE"
 
-    # -----------------------------------------------------
-    # 2. PROMPT UPSAMPLER
-    # -----------------------------------------------------
-
-    echo "Downloading FLUX.3 Prompt Upsampler"
-
-    download_model "FLUX.3 Qwen3.5 9B Prompt Upsampler W4A8" \
-      hf download "$REPO" \
-      text_encoders/qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors \
-      --local-dir "$BASE"
-
+    
     # -----------------------------------------------------
     # 3. CLIP
     # -----------------------------------------------------
@@ -224,6 +220,17 @@ if [ "$USE_FLUX3" = "1" ]; then
     download_model "FLUX.3 Klein VAE" \
       hf download "$REPO" \
       vae/flux2-vae.safetensors \
+      --local-dir "$BASE"
+    
+    # -----------------------------------------------------
+    # 2. PROMPT UPSAMPLER
+    # -----------------------------------------------------
+
+    echo "Downloading FLUX.3 Prompt Upsampler"
+
+    download_model "FLUX.3 Qwen3.5 9B Prompt Upsampler W4A8" \
+      hf download "$REPO" \
+      text_encoders/qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors \
       --local-dir "$BASE"
 
     echo "[INFO] FLUX.3 download completed"
