@@ -159,6 +159,11 @@ hf download goodluck0290/odi \
   flux3_trsx64_003_r64_768_000001250.safetensors \
   --revision main \
   --local-dir /app/ComfyUI/models/loras/flux3
+#https://huggingface.co/goodluck0290/odi/blob/main/flux3_trsx64_003_r64_768_000001750.safetensors
+hf download goodluck0290/odi \
+  flux3_trsx64_003_r64_768_000001750.safetensors \
+  --revision main \
+  --local-dir /app/ComfyUI/models/loras/flux3
   
 #https://huggingface.co/datasets/hardlyworking/Vagina-Vision-Image-Folder-Captions-Included/tree/main
 # =========================================================
