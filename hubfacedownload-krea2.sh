@@ -251,6 +251,24 @@ hf download goodluck0290/odi \
   Krea2-realism-V2.safetensors \
   --revision main \
   --local-dir /app/ComfyUI/models/loras/krea2/
+
+#https://huggingface.co/goodluck0290/odi/blob/main/trsx64_r64_000000750.safetensors
+hf download goodluck0290/odi \
+  trsx64_r64_000000750.safetensors \
+  --revision main \
+  --local-dir /app/ComfyUI/models/loras/krea2/
+
+#https://huggingface.co/goodluck0290/odi/blob/main/trsx64_r64_000001250.safetensors
+hf download goodluck0290/odi \
+  trsx64_r64_000001250.safetensors \
+  --revision main \
+  --local-dir /app/ComfyUI/models/loras/krea2/
+
+#https://huggingface.co/goodluck0290/odi/blob/main/aolix64_r64_000001250.safetensors
+hf download goodluck0290/odi \
+  aolix64_r64_000001250.safetensors \
+  --revision main \
+  --local-dir /app/ComfyUI/models/loras/krea2/
   
 # =========================================================
 # DOWNLOAD KREA 2 TURBO FP8
