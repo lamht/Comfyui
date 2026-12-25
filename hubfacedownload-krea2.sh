@@ -269,6 +269,36 @@ hf download goodluck0290/odi \
   aolix64_r64_000001250.safetensors \
   --revision main \
   --local-dir /app/ComfyUI/models/loras/krea2/
+
+#https://huggingface.co/goodluck0290/odi/blob/main/athena_chu_krea2v1_28_qfloat8.safetensors
+hf download goodluck0290/odi \
+  athena_chu_krea2v1_28_qfloat8.safetensors \
+  --revision main \
+  --local-dir /app/ComfyUI/models/loras/krea2/
+
+#https://huggingface.co/goodluck0290/odi/blob/main/huii_huii_krea2v1_30_qfloat8.safetensors
+hf download goodluck0290/odi \
+  huii_huii_krea2v1_30_qfloat8.safetensors \
+  --revision main \
+  --local-dir /app/ComfyUI/models/loras/krea2/
+
+#https://huggingface.co/goodluck0290/odi/blob/main/joey_wang_krea2v1_24_qfloat8.safetensors
+hf download goodluck0290/odi \
+  joey_wang_krea2v1_24_qfloat8.safetensors \
+  --revision main \
+  --local-dir /app/ComfyUI/models/loras/krea2/
+
+#https://huggingface.co/goodluck0290/odi/blob/main/miku_tanaka_krea2v1_30_qfloat8.safetensors
+hf download goodluck0290/odi \
+  miku_tanaka_krea2v1_30_qfloat8.safetensors \
+  --revision main \
+  --local-dir /app/ComfyUI/models/loras/krea2/
+
+#https://huggingface.co/goodluck0290/odi/blob/main/vivian_hsu_krea2v1_28_qfloat8.safetensors
+hf download goodluck0290/odi \
+  vivian_hsu_krea2v1_28_qfloat8.safetensors \
+  --revision main \
+  --local-dir /app/ComfyUI/models/loras/krea2/
   
 # =========================================================
 # DOWNLOAD KREA 2 TURBO FP8
