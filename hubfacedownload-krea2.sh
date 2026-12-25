@@ -299,6 +299,12 @@ hf download goodluck0290/odi \
   vivian_hsu_krea2v1_28_qfloat8.safetensors \
   --revision main \
   --local-dir /app/ComfyUI/models/loras/krea2/
+
+#https://huggingface.co/goodluck0290/odi/blob/main/liuyifeikera_c1-st10000.safetensors
+hf download goodluck0290/odi \
+  liuyifeikera_c1-st10000.safetensors \
+  --revision main \
+  --local-dir /app/ComfyUI/models/loras/krea2/
   
 # =========================================================
 # DOWNLOAD KREA 2 TURBO FP8
