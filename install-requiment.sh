@@ -206,6 +206,10 @@ clone_node \
 clone_node \
     "https://github.com/lbouaraba/comfyui-krea2edit.git" \
     "$COMFY_PATH/custom_nodes/comfyui-krea2edit"
+#git clone https://github.com/molbal/ComfyUI-GGUF
+clone_node \
+    "https://github.com/molbal/ComfyUI-GGUF.git" \
+    "$COMFY_PATH/custom_nodes/ComfyUI-GGUF"
 
 # ==============================
 # PYTHON SELECTION
