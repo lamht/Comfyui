@@ -165,6 +165,12 @@ hf download AnWoj/flux3-klein-identity-v1 \
   flux3_klein_identity_v1.safetensors \
   --revision main \
   --local-dir /app/ComfyUI/models/loras/flux3
+
+#https://huggingface.co/goodluck0290/odi/blob/main/Asian_Realistic_NexBlend01F3K.safetensors
+hf download goodluck0290/odi \
+  Asian_Realistic_NexBlend01F3K.safetensors \
+  --revision main \
+  --local-dir /app/ComfyUI/models/loras/flux3
   
 #https://huggingface.co/datasets/hardlyworking/Vagina-Vision-Image-Folder-Captions-Included/tree/main
 
