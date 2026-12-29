@@ -198,10 +198,6 @@ hf download goodluck0290/odi mylora_klein_003_v3_000002400.safetensors --local-d
 download_model "my_lora_klein_004_v2_000001250.safetensors" \
 hf download goodluck0290/odi my_lora_klein_004_v2_000001250.safetensors --local-dir "$BASE/loras/flux2"
 
-# 8
-download_model "my_lora_klein_004_v2_000001500.safetensors" \
-hf download goodluck0290/odi my_lora_klein_004_v2_000001500.safetensors --local-dir "$BASE/loras/flux2"
-
 # 9
 download_model "flux2_lora005.safetensors" \
 hf download goodluck0290/odi flux2_lora005.safetensors --local-dir "$BASE/loras/flux2"
