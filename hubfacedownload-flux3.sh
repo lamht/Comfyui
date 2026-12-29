@@ -18,11 +18,6 @@ if ! command -v hf >/dev/null 2>&1; then
   curl -LsSf https://hf.co/cli/install.sh | bash
 fi
 
-## INSTALLATION GDOWN (Colab only)
-if [ "${COLAB:-}" = "1" ] && ! command -v gdown >/dev/null 2>&1; then
-  pip install -q gdown
-fi
-
 # tăng tốc download
 export HF_XET_HIGH_PERFORMANCE=1
 
@@ -138,12 +133,6 @@ mkdir -p "$BASE/loras" "$BASE/checkpoints" "$BASE/clip" "$BASE/vae" "$BASE/upsca
 # DOWNLOAD LORA (FACE SWAP)
 # ==============================
 
-#https://www.dropbox.com/scl/fi/9jsopj6oxqtva4mbuvi1w/Flux3_klein_facial_texture_10000.safetensors?rlkey=xdevnl7xbflkfrztlgvr3e1q9&st=z3hrkyp3&dl=0
-# download_model "Flux3_klein_facial_texture_10000.safetensors" wget -O "$BASE/loras/flux3/Flux3_klein_facial_texture_10000.safetensors" "https://www.dropbox.com/scl/fi/9jsopj6oxqtva4mbuvi1w/Flux3_klein_facial_texture_10000.safetensors?rlkey=xdevnl7xbflkfrztlgvr3e1q9&st=z3hrkyp3&dl=1"
-
-#https://www.dropbox.com/scl/fi/6tju727bm7497g5gd43op/flux-3-image-klein-consistency.safetensors?rlkey=5lsuj65s8q4j4oednfo2gwgp9&st=hwnjbfb5&dl=0
-#download_model "flux-3-image-klein-consistency.safetensors" wget -O "$BASE/loras/flux3/flux-3-image-klein-consistency.safetensors" "https://www.dropbox.com/scl/fi/6tju727bm7497g5gd43op/flux-3-image-klein-consistency.safetensors?rlkey=5lsuj65s8q4j4oednfo2gwgp9&st=hwnjbfb5&dl=1"
-
 hf download ausboss/FLUX-3-Image-Klein-Consistency-LoRA flux-3-image-klein-consistency.safetensors --local-dir /app/ComfyUI/models/loras/flux3
 hf download ausboss/FLUX-3-Image-Klein-Restore-LoRA flux-3-image-klein-restore.safetensors --local-dir /app/ComfyUI/models/loras/flux3
 hf download goodluck0290/odi Pussfix_flux3_klein_face_rank32_3000.safetensors --local-dir /app/ComfyUI/models/loras/flux3
@@ -164,143 +153,73 @@ hf download goodluck0290/odi \
   flux3_trsx64_003_r64_768_000001750.safetensors \
   --revision main \
   --local-dir /app/ComfyUI/models/loras/flux3
+
+#https://huggingface.co/goodluck0290/odi/blob/main/flux3_trsx64_003_r64_768_000001000.safetensors
+hf download goodluck0290/odi \
+  flux3_trsx64_003_r64_768_000001000.safetensors \
+  --revision main \
+  --local-dir /app/ComfyUI/models/loras/flux3
+
+#https://huggingface.co/AnWoj/flux3-klein-identity-v1/blob/main/flux3_klein_identity_v1.safetensors
+hf download AnWoj/flux3-klein-identity-v1 \
+  flux3_klein_identity_v1.safetensors \
+  --revision main \
+  --local-dir /app/ComfyUI/models/loras/flux3
   
 #https://huggingface.co/datasets/hardlyworking/Vagina-Vision-Image-Folder-Captions-Included/tree/main
-# =========================================================
-# DETECT FLUX VERSION
-# =========================================================
-
-# Default: FLUX.2
-USE_FLUX3=1
-
-# Check environment capability
-if [ "${FLUX3:-0}" = "1" ] || [ "${USE_FLUX3:-0}" = "1" ]; then
-    USE_FLUX3=1
-fi
-
-if [ "$USE_FLUX3" = "1" ]; then
-    echo "[INFO] FLUX.3 environment detected"
-else
-    echo "[INFO] FLUX.3 not detected - using FLUX.2"
-fi
-
 
 # =========================================================
 # DOWNLOAD FLUX.3 KLEIN
 # =========================================================
 
-if [ "$USE_FLUX3" = "1" ]; then
+echo "[INFO] FLUX.3 environment detected"
 
-    REPO="black-forest-labs/flux-3-image-klein-comfy"
+REPO="black-forest-labs/flux-3-image-klein-comfy"
 
-    # -----------------------------------------------------
-    # 1. DIFFUSION MODEL
-    # -----------------------------------------------------
+# ---------------------------------------------------------
+# 1. DIFFUSION MODEL
+# ---------------------------------------------------------
 
-    echo "Downloading FLUX.3 diffusion model"
+echo "Downloading FLUX.3 diffusion model"
 
-    download_model "FLUX.3 Klein Diffusion INT8" \
-      hf download "$REPO" \
-      diffusion_models/flux3-image-klein-int8-convrot.safetensors \
-      --local-dir "$BASE"
+download_model "FLUX.3 Klein Diffusion INT8" \
+  hf download "$REPO" \
+  diffusion_models/flux3-image-klein-int8-convrot.safetensors \
+  --local-dir "$BASE"
 
-    
-    # -----------------------------------------------------
-    # 3. CLIP
-    # -----------------------------------------------------
+# ---------------------------------------------------------
+# 2. CLIP
+# ---------------------------------------------------------
 
-    echo "Downloading FLUX.3 Qwen3-VL"
+echo "Downloading FLUX.3 Qwen3-VL"
 
-    download_model "FLUX.3 Qwen3-VL 4B INT8" \
-      hf download "$REPO" \
-      text_encoders/qwen3vl_4b_int8_convrot.safetensors \
-      --local-dir "$BASE"
+download_model "FLUX.3 Qwen3-VL 4B INT8" \
+  hf download "$REPO" \
+  text_encoders/qwen3vl_4b_int8_convrot.safetensors \
+  --local-dir "$BASE"
 
-    # -----------------------------------------------------
-    # 4. VAE
-    # -----------------------------------------------------
+# ---------------------------------------------------------
+# 3. VAE
+# ---------------------------------------------------------
 
-    echo "Downloading FLUX.3 VAE"
+echo "Downloading FLUX.3 VAE"
 
-    download_model "FLUX.3 Klein VAE" \
-      hf download "$REPO" \
-      vae/flux2-vae.safetensors \
-      --local-dir "$BASE"
-    
-    # -----------------------------------------------------
-    # 2. PROMPT UPSAMPLER
-    # -----------------------------------------------------
+download_model "FLUX.3 Klein VAE" \
+  hf download "$REPO" \
+  vae/flux2-vae.safetensors \
+  --local-dir "$BASE"
 
-    echo "Downloading FLUX.3 Prompt Upsampler"
+# ---------------------------------------------------------
+# 4. PROMPT UPSAMPLER
+# ---------------------------------------------------------
 
-    download_model "FLUX.3 Qwen3.5 9B Prompt Upsampler W4A8" \
-      hf download "$REPO" \
-      text_encoders/qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors \
-      --local-dir "$BASE"
+echo "Downloading FLUX.3 Prompt Upsampler"
 
-    echo "[INFO] FLUX.3 download completed"
+download_model "FLUX.3 Qwen3.5 9B Prompt Upsampler W4A8" \
+  hf download "$REPO" \
+  text_encoders/qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors \
+  --local-dir "$BASE"
 
-
-# =========================================================
-# DOWNLOAD FLUX.2 KLEIN (DEFAULT)
-# =========================================================
-
-else
-
-    # -----------------------------------------------------
-    # 1. DIFFUSION MODEL
-    # -----------------------------------------------------
-
-    echo "Downloading flux-2-klein-9b-fp8.safetensors"
-
-    if [ "${COLAB:-}" = "1" ]; then
-        echo "[INFO] Downloading using gdown for Colab"
-
-        download_model "FLUX.2 Klein 9B FP8" \
-          gdown --continue \
-          "1vOVw0uXxjhpwy1Q2QyHmRsvegLMc5VTG" \
-          -O "/app/ComfyUI/models/diffusion_models/flux-2-klein-9b-fp8.safetensors"
-    else
-        download_model "FLUX.2 Klein 9B FP8" \
-          hf download black-forest-labs/FLUX.2-klein-9b-fp8 \
-          flux-2-klein-9b-fp8.safetensors \
-          --local-dir "$BASE/diffusion_models"
-    fi
-
-    # -----------------------------------------------------
-    # 2. CLIP
-    # -----------------------------------------------------
-
-    echo "Downloading qwen_3_8b_fp8mixed.safetensors"
-
-    download_model "FLUX.2 Qwen3 8B" \
-      hf download Comfy-Org/vae-text-encorder-for-flux-klein-9b \
-      split_files/text_encoders/qwen_3_8b_fp8mixed.safetensors \
-      --local-dir "$BASE/clip"
-
-    if [ -f "$BASE/clip/split_files/text_encoders/qwen_3_8b_fp8mixed.safetensors" ]; then
-        mv "$BASE/clip/split_files/text_encoders/qwen_3_8b_fp8mixed.safetensors" \
-           "$BASE/clip/qwen_3_8b_fp8mixed.safetensors"
-    fi
-
-    # -----------------------------------------------------
-    # 3. VAE
-    # -----------------------------------------------------
-
-    echo "Downloading flux2-vae.safetensors"
-
-    download_model "FLUX.2 Klein VAE" \
-      hf download Comfy-Org/vae-text-encorder-for-flux-klein-9b \
-      split_files/vae/flux2-vae.safetensors \
-      --local-dir "$BASE/vae"
-
-    if [ -f "$BASE/vae/split_files/vae/flux2-vae.safetensors" ]; then
-        mv "$BASE/vae/split_files/vae/flux2-vae.safetensors" \
-           "$BASE/vae/flux2-vae.safetensors"
-    fi
-
-    echo "[INFO] FLUX.2 download completed"
-
-fi
+echo "[INFO] FLUX.3 download completed"
 
 echo "✅ Download complete!"

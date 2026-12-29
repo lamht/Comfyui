@@ -140,20 +140,24 @@ mkdir -p "$BASE/loras" "$BASE/checkpoints" "$BASE/clip" "$BASE/vae" "$BASE/upsca
 # DOWNLOAD ADDITIONAL MODELS
 # ==============================
 
-#https://www.dropbox.com/scl/fi/ys7df7zfiufa31ggktcdf/krea2_odi_krea2_V1.safetensors?rlkey=2rn859lxrexgu0dtvvuvguz37&st=vyri6ru3&dl=0
-download_model "krea2_odi_krea2_V1.safetensors" wget -O "$BASE/loras/krea2_odi_krea2_V1.safetensors" "https://www.dropbox.com/scl/fi/ys7df7zfiufa31ggktcdf/krea2_odi_krea2_V1.safetensors?rlkey=2rn859lxrexgu0dtvvuvguz37&st=vyri6ru3&dl=1"
+download_model "krea2_odi_krea2_V1.safetensors" \
+hf download goodluck0290/odi krea2_odi_krea2_V1.safetensors --local-dir "$BASE/loras"
 
-#https://www.dropbox.com/scl/fi/oyjl1f6axg6lu3nyr04ie/krea2_identity_edit_v2_r128.safetensors?rlkey=93yw5anjjgly0piyb0t6bmzua&st=d0ies4it&dl=0
-download_model "krea2_identity_edit_v2_r128.safetensors" wget -O "$BASE/loras/krea2_identity_edit_v2_r128.safetensors" "https://www.dropbox.com/scl/fi/oyjl1f6axg6lu3nyr04ie/krea2_identity_edit_v2_r128.safetensors?rlkey=93yw5anjjgly0piyb0t6bmzua&st=d0ies4it&dl=1"
+# Identity Edit
+download_model "krea2_identity_edit_v2_r128.safetensors" \
+hf download goodluck0290/odi krea2_identity_edit_v2_r128.safetensors --local-dir "$BASE/loras"
 
-#https://www.dropbox.com/scl/fi/95dse9le52idxbtwsq93d/krea2_pretty_odi_v2.safetensors?rlkey=p2ucb0sx65j9p009aihj3g369&st=g3ollcap&dl=0
-download_model "krea2_pretty_odi_v2.safetensors" wget -O "$BASE/loras/krea2_pretty_odi_v2.safetensors" "https://www.dropbox.com/scl/fi/95dse9le52idxbtwsq93d/krea2_pretty_odi_v2.safetensors?rlkey=p2ucb0sx65j9p009aihj3g369&st=g3ollcap&dl=1"
+# Pretty ODI
+download_model "krea2_pretty_odi_v2.safetensors" \
+hf download goodluck0290/odi krea2_pretty_odi_v2.safetensors --local-dir "$BASE/loras"
 
-#https://www.dropbox.com/scl/fi/4tbklc8dhbijs0pz14a9b/Krea2_spread_odi.safetensors?rlkey=uresac2gggw89ycyd5hbxo04o&st=uo69zn9i&dl=0
-download_model "Krea2_spread_odi.safetensors" wget -O "$BASE/loras/Krea2_spread_odi.safetensors" "https://www.dropbox.com/scl/fi/4tbklc8dhbijs0pz14a9b/Krea2_spread_odi.safetensors?rlkey=uresac2gggw89ycyd5hbxo04o&st=uo69zn9i&dl=1"
+# Spread ODI
+download_model "Krea2_spread_odi.safetensors" \
+hf download goodluck0290/odi Krea2_spread_odi.safetensors --local-dir "$BASE/loras"
 
-#https://www.dropbox.com/scl/fi/0d5y77xa2uy7ma81aiyjy/Krea_2_innie_82_rank_128-0000001000.safetensors?rlkey=ucv5f2zg2yqc0t23pn62fd4e0&st=8bfkyzmh&dl=0
-download_model "Krea_2_innie_82_rank_128-0000001000.safetensors" wget -O "$BASE/loras/Krea_2_innie_82_rank_128-0000001000.safetensors" "https://www.dropbox.com/scl/fi/0d5y77xa2uy7ma81aiyjy/Krea_2_innie_82_rank_128-0000001000.safetensors?rlkey=ucv5f2zg2yqc0t23pn62fd4e0&st=8bfkyzmh&dl=1"
+# Innie
+download_model "Krea_2_innie_82_rank_128-0000001000.safetensors" \
+hf download goodluck0290/odi Krea_2_innie_82_rank_128-0000001000.safetensors --local-dir "$BASE/loras"
 
 #https://huggingface.co/goodluck0290/odi/blob/main/krea2_snofs_v1_6.safetensors
 hf download goodluck0290/odi krea2_snofs_v1_6.safetensors --local-dir /app/ComfyUI/models/loras/krea2/
