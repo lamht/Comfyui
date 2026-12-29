@@ -171,6 +171,12 @@ hf download goodluck0290/odi \
   Asian_Realistic_NexBlend01F3K.safetensors \
   --revision main \
   --local-dir /app/ComfyUI/models/loras/flux3
+
+#https://huggingface.co/pandacooming/FLUX-3-Image-Klein-TrueRelight-LoRA/blob/main/pytorch_lora_weights.safetensors
+hf download pandacooming/FLUX-3-Image-Klein-TrueRelight-LoRA \
+  pytorch_lora_weights.safetensors \
+  --revision main \
+  --local-dir /app/ComfyUI/models/loras/flux3
   
 #https://huggingface.co/datasets/hardlyworking/Vagina-Vision-Image-Folder-Captions-Included/tree/main
 
