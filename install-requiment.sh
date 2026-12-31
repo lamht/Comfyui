@@ -359,7 +359,7 @@ if [ -n "$CLOUDFLARED_PIDS" ]; then
 fi
 
 # Forward port 9999 nginx -> ComfyUI 8189.
-pkill -9 -x cloudflared
+pkill -9 -x cloudflared || true
 sleep 2
 nohup cloudflared tunnel --url http://localhost:9999 --protocol http2 \
     > "$SCRIPT_DIR/cf.log" 2>&1 &
