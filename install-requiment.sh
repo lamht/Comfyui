@@ -351,7 +351,7 @@ fi
 # ==============================
 echo "[INFO] Starting Cloudflared..."
 
-CLOUDFLARED_PIDS="$(pgrep -f 'cloudflared tunnel.*127\.0\.0\.1:9999' 2>/dev/null || true)"
+CLOUDFLARED_PIDS="$(ps -ef | grep -E '[c]loudflared.*9999' | awk '{print $2}' 2>/dev/null || true)"
 if [ -n "$CLOUDFLARED_PIDS" ]; then
     while read -r PID; do
         [ -n "$PID" ] && kill -9 "$PID" || true
@@ -359,7 +359,6 @@ if [ -n "$CLOUDFLARED_PIDS" ]; then
 fi
 
 # Forward port 9999 nginx -> ComfyUI 8189.
-pkill -9 -x cloudflared || true
 sleep 2
 nohup cloudflared tunnel --url http://localhost:9999 --protocol http2 \
     > "$SCRIPT_DIR/cf.log" 2>&1 &
