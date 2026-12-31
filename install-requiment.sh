@@ -289,27 +289,25 @@ echo "[INFO] Done installing SQLAlchemy..."
 # ==============================
 echo "[INFO] Stopping old ComfyUI..."
 for port in 8188 8189; do
-  echo "[INFO] Dang kiem tra cong $port..."
-  pids=$(lsof -ti tcp:"$port" 2>/dev/null) || {
-    echo "[WARN] Khong lay duoc PID tren cong $port (co the loi lsof hoac chua co tien trinh), bo qua."
-    continue
-  }
+  echo "[INFO] Checking processes for port $port..."
+  pids=$(ps -ef | grep -E "[c]omfy.*${port}|[p]ython.*main\.py.*--port[= ]${port}" | awk '{print $2}' 2>/dev/null || true)
 
   if [ -z "$pids" ]; then
-    echo "[INFO] Khong co tien trinh nao dung cong $port."
+    echo "[INFO] No matching ComfyUI process found for port $port."
     continue
   fi
 
-  echo "[INFO] Tim thay PID tren cong $port: $pids"
+  echo "[INFO] Found PID(s) for port $port: $pids"
   for pid in $pids; do
     if kill -9 "$pid" 2>/dev/null; then
-      echo "[OK] Da kill PID $pid tren cong $port."
+      echo "[OK] Killed PID $pid for port $port."
     else
-      echo "[WARN] Khong kill duoc PID $pid tren cong $port (co the thieu quyen hoac da thoat), bo qua."
+      echo "[WARN] Failed to kill PID $pid for port $port (insufficient permissions or already exited), skipping."
     fi
   done
 done
 echo "[DONE] Cleaning up old processes."
+
 # ==============================
 # START COMFYUI
 # ==============================
