@@ -316,11 +316,13 @@ hf download goodluck0290/odi \
   --revision main \
   --local-dir /app/ComfyUI/models/loras/krea2/
 
-#https://huggingface.co/goodluck0290/odi/blob/main/face2_c1-st3000.safetensors
+#https://huggingface.co/goodluck0290/odi/blob/main/face2_c1-st8000.safetensors
 hf download goodluck0290/odi \
-  face2_c1-st3000.safetensors \
+  face2_c1-st8000.safetensors \
   --revision main \
   --local-dir /app/ComfyUI/models/loras/krea2/
+
+
 
 # =========================================================
 # DOWNLOAD KREA 2 TURBO FP8
