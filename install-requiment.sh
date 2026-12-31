@@ -288,8 +288,28 @@ echo "[INFO] Done installing SQLAlchemy..."
 # STOP OLD COMFYUI
 # ==============================
 echo "[INFO] Stopping old ComfyUI..."
-for port in 8188 8189; do pids=$(lsof -ti tcp:$port); [ -z "$pids" ] || kill -9 $pids; done
+for port in 8188 8189; do
+  echo "[INFO] Dang kiem tra cong $port..."
+  pids=$(lsof -ti tcp:"$port" 2>/dev/null) || {
+    echo "[WARN] Khong lay duoc PID tren cong $port (co the loi lsof hoac chua co tien trinh), bo qua."
+    continue
+  }
 
+  if [ -z "$pids" ]; then
+    echo "[INFO] Khong co tien trinh nao dung cong $port."
+    continue
+  fi
+
+  echo "[INFO] Tim thay PID tren cong $port: $pids"
+  for pid in $pids; do
+    if kill -9 "$pid" 2>/dev/null; then
+      echo "[OK] Da kill PID $pid tren cong $port."
+    else
+      echo "[WARN] Khong kill duoc PID $pid tren cong $port (co the thieu quyen hoac da thoat), bo qua."
+    fi
+  done
+done
+echo "[DONE] Cleaning up old processes."
 # ==============================
 # START COMFYUI
 # ==============================
