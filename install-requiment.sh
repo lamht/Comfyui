@@ -12,6 +12,7 @@ fi
 # ==============================
 # SCRIPT PATHS
 # ==============================
+COMFY_PORT="${COMFY_PORT:-8189}"
 SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
 
 export COMFY_PATH="$SCRIPT_DIR/ComfyUI"
@@ -282,75 +283,12 @@ echo "[INFO] Installing SQLAlchemy..."
 "$PYTHON" -m pip install sqlalchemy --break-system-packages
 
 echo "[INFO] Done installing SQLAlchemy..."
-# ==============================
-# CHECK / INSTALL PYTORCH
-# ==============================
-# echo
-# echo "======================================"
-# echo " CHECKING PYTORCH / CUDA"
-# echo "======================================"
-
-# if TORCH_INFO="$("$PYTHON" -c '
-# import torch
-
-# if not torch.cuda.is_available():
-#     raise RuntimeError("CUDA is not available in PyTorch")
-
-# torch.zeros(1, device="cuda")
-# torch.cuda.synchronize()
-# print(f"PyTorch {torch.__version__}, CUDA {torch.version.cuda}, GPU {torch.cuda.get_device_name(0)}")
-# ' 2>&1)"
-# then
-#     echo "[INFO] Existing PyTorch installation is working properly."
-#     echo "[INFO] $TORCH_INFO"
-# else
-#     echo "[WARNING] PyTorch check failed or CUDA not accessible."
-#     echo "$TORCH_INFO"
-
-#     if [ -f "$SCRIPT_DIR/install_torch_auto.sh" ]; then
-#         echo "[INFO] Running install_torch_auto.sh..."
-#         chmod +x "$SCRIPT_DIR/install_torch_auto.sh"
-#         "$SCRIPT_DIR/install_torch_auto.sh" || true
-#     else
-#         echo "[WARNING] install_torch_auto.sh not found, keeping system PyTorch."
-#     fi
-# fi
-
-# ==============================
-# STOP PYTHON PROCESSES
-# ==============================
-echo "[INFO] Stopping existing Python processes..."
-
-PYTHON_PIDS="$(pgrep -f '(^|/)(python|python3)([0-9.]*)(\)|[[:space:]])' 2>/dev/null || true)"
-
-if [ -n "$PYTHON_PIDS" ]; then
-    while read -r PID; do
-        [ -n "$PID" ] && kill -TERM "$PID" 2>/dev/null || true
-    done <<< "$PYTHON_PIDS"
-    sleep 2
-
-    PYTHON_PIDS="$(pgrep -f '(^|/)(python|python3)([0-9.]*)(\)|[[:space:]])' 2>/dev/null || true)"
-    if [ -n "$PYTHON_PIDS" ]; then
-        while read -r PID; do
-            [ -n "$PID" ] && kill -KILL "$PID" 2>/dev/null || true
-        done <<< "$PYTHON_PIDS"
-    fi
-fi
 
 # ==============================
 # STOP OLD COMFYUI
 # ==============================
 echo "[INFO] Stopping old ComfyUI..."
-
-COMFY_PORT=8189
-PIDS="$(lsof -t -i:"$COMFY_PORT" 2>/dev/null || true)"
-
-if [ -n "$PIDS" ]; then
-    while read -r PID; do
-        [ -n "$PID" ] && kill -9 "$PID" || true
-    done <<< "$PIDS"
-    sleep 2
-fi
+for port in 8188 8189; do pids=$(lsof -ti tcp:$port); [ -z "$pids" ] || kill -9 $pids; done
 
 # ==============================
 # START COMFYUI
